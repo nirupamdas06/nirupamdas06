@@ -1,8 +1,13 @@
-Hi, I’m Nirupam Das.
-I build high-performance websites that convert visitors into paying clients.
+## 👋 About Me
 
-Every project I take on is focused on results — fast loading speeds, clean structure, and a seamless user experience that builds trust and drives conversions. I don’t just design websites that look good; I create digital assets that support business growth.
+Hi, I’m **Nirupam Das** — a frontend developer specializing in **high-performance, conversion-focused websites**.
 
-I work with a detail-oriented approach, ensuring each element — from layout to performance — is crafted to feel premium and function flawlessly.
+I build fast, responsive, and well-structured web experiences that not only look modern but also help businesses **build trust and turn visitors into clients**. My approach combines clean design, optimized performance, and a clear user journey to ensure every website delivers real results.
 
-If you’re looking for a website that reflects the quality of your business and actually delivers results, we’ll work well together.
+I focus on the details that matter — from layout and responsiveness to speed and usability — so the final product feels **premium, smooth, and reliable across all devices**.
+
+I don’t just create websites for appearance — I build **digital assets designed to support business growth**.
+
+---
+
+📩 Open to freelance projects, collaborations, and professional opportunities.
